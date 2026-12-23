@@ -1,0 +1,5 @@
+order_id,user_id,item_name,item_category,order_amount,order_date,delivery_status,days_since_delivery,delay_days
+ORD-101,USR-01,Wireless Headphones,Electronics,149.99,2026-12-18,In Transit - Patna Hub,0,0
+ORD-102,USR-02,Smartwatch Pro,Opened Electronics,649.00,2026-12-10,Delivered,10,0
+ORD-103,USR-03,Winter Jacket,Apparel,120.00,2026-12-01,Delayed - Customs Hold,0,9
+ORD-104,USR-04,Designer Sneakers,Clearance,210.00,2026-11-15,Delivered,35,0

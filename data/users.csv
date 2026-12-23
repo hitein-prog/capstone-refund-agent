@@ -1,0 +1,5 @@
+user_id,customer_name,account_age_days,total_orders,past_returns_60d,chargeback_history
+USR-01,Aarav Sharma,450,18,1,0
+USR-02,Priya Verma,25,4,4,1
+USR-03,Rohan Das,820,32,0,0
+USR-04,Neha Gupta,110,6,3,0
