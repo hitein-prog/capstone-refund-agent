@@ -21,7 +21,7 @@ A 100% local, open-weight customer support AI agent built with **Ollama (`gemma4
 ## How to Reproduce Results
 1. Clone this repository and navigate to the project root:
    ```bash
-   git clone https://github.com<your-username>/capstone-refund-agent.git
+   git clone git clone https://github.com/hitein-prog/capstone-refund-agent.git
    cd capstone-refund-agent
    ```
 2. Create and activate a Python virtual environment:
